@@ -1,0 +1,30 @@
+{
+  "page": "appli",
+  "titre": "Convention Mini",
+  "misAJour": "2026-12-18T12:15:22.587Z",
+  "applis": [
+    {
+      "id": "convention-mini",
+      "nom": "Convention Mini",
+      "version": "V1.8",
+      "date": "13/12/2026",
+      "description": "Voir d'un coup d'œil qui a un stage et qui n'en a pas, par classe, à partir de Pronote (lecture seule).",
+      "nouveautes": "",
+      "logo": "logo.svg",
+      "fichiers": {
+        "windows": {
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-windows.exe",
+          "taille": 102026845
+        },
+        "android": {
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-android.apk",
+          "taille": 939640
+        },
+        "notice": {
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-notice.pdf",
+          "taille": 697106
+        }
+      }
+    }
+  ]
+}
