@@ -1,31 +1,31 @@
 {
   "page": "appli",
   "titre": "Convention Mini",
-  "misAJour": "2026-12-18T19:54:56.015Z",
+  "misAJour": "2026-12-18T20:53:22.825Z",
   "applis": [
     {
       "id": "convention-mini",
       "nom": "Convention Mini",
-      "version": "V1.8",
+      "version": "V1.9",
       "date": "18/12/2026",
       "description": "Voir d'un coup d'œil qui a un stage et qui n'en a pas, par classe, à partir de Pronote (lecture seule).",
-      "nouveautes": "",
+      "nouveautes": "Connexion pour les collègues des autres lycées : le Pronote de chacun est pris dans son ENT.",
       "logo": "logo.svg",
       "fichiers": {
         "windows": {
-          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-windows.exe",
-          "taille": 102026845
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-9/convention-mini-v1-9-windows.exe",
+          "taille": 102027333
         },
         "android": {
-          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-android.apk",
-          "taille": 939640
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-9/convention-mini-v1-9-android.apk",
+          "taille": 922265
         },
         "mac": {
-          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-mac.dmg",
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-9/convention-mini-v1-9-mac.dmg",
           "taille": 228333166
         },
         "notice": {
-          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-8/convention-mini-v1-8-notice.pdf",
+          "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-9/convention-mini-v1-9-notice.pdf",
           "taille": 697106
         }
       }
