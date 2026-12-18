@@ -1,7 +1,7 @@
 {
   "page": "appli",
   "titre": "Convention Mini",
-  "misAJour": "2026-12-18T20:53:22.825Z",
+  "misAJour": "2026-12-18T20:59:20.605Z",
   "applis": [
     {
       "id": "convention-mini",
@@ -22,7 +22,7 @@
         },
         "mac": {
           "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-9/convention-mini-v1-9-mac.dmg",
-          "taille": 228333166
+          "taille": 228352078
         },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/convention-mini/releases/download/v1-9/convention-mini-v1-9-notice.pdf",
